@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Southern Spice – React Billing</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- Bill print area (used only for printing) -->
+    <section id="bill-print-area">
+      <div class="bill-header">
+        <h1>Southern Spice</h1>
+        <p>Restaurant Bill</p>
+        <p id="bill-datetime"></p>
+      </div>
+      <table class="bill-table">
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Qty</th>
+            <th>Price</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody id="bill-items"></tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">Subtotal</td>
+            <td id="bill-subtotal">₹0.00</td>
+          </tr>
+          <tr>
+            <td colspan="3">Tax (5%)</td>
+            <td id="bill-tax">₹0.00</td>
+          </tr>
+          <tr>
+            <td colspan="3"><strong>Grand Total</strong></td>
+            <td id="bill-grand-total"><strong>₹0.00</strong></td>
+          </tr>
+        </tfoot>
+      </table>
+      <p class="bill-footer">Thank you. Visit again!</p>
+    </section>
+
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+
